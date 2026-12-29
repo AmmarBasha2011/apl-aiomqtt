@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة aiomqtt للغة APL
 
 مكتبة aiomqtt للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aiomqtt`.
